@@ -1,3 +1,4 @@
+
 # Symbol Table for Compiler Semantic Analysis
 
 This project implements a symbol table for the semantic analysis phase of a compiler.
@@ -13,3 +14,4 @@ Features:
 Technologies Used:
 - C Programming
 - Compiler Design Concepts
+
